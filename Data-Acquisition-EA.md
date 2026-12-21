@@ -1,6 +1,6 @@
 # Data Acquisition — Epigenetic Aging (EA)
 
-> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
+> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
 
 Plan-1 Docker smoke uses public **GEO GSE87571** (blood DNA methylation). Sample metadata and GSM column order come from the series-matrix file; **beta values are read from supplementary** `GSE87571_matrix1of2.txt.gz` because GEO publishes an empty probe table in the series-matrix (header row only).
 
@@ -47,6 +47,6 @@ Downloader: [`scripts/download_geo_ea_sample.py`](../../scripts/download_geo_ea_
 
 ## Docker
 
-From `Bio-NAS/`: `docker compose up --build` runs download → `verify_geo_smoke.py` → `train_toy_nas_cpu.py --ea`. The first successful EA download streams the large supplementary matrix once; re-runs skip when `.ready` exists. Set `SKIP_EPIGENETIC_AGING_NAS=1` to skip only the toy NAS step (download + verify still run). See [`docker/README.md`](../../docker/README.md).
+From `BASIL/`: `docker compose up --build` runs download → `verify_geo_smoke.py` → `train_toy_nas_cpu.py --ea`. The first successful EA download streams the large supplementary matrix once; re-runs skip when `.ready` exists. Set `SKIP_EPIGENETIC_AGING_NAS=1` to skip only the toy NAS step (download + verify still run). See [`docker/README.md`](../../docker/README.md).
 
 A **Ready** dashboard row matches RA/BRCA parity: `.ready`, `manifest.json`, per-sample methylation TSVs, and `nas_demo_results.json` after toy NAS.

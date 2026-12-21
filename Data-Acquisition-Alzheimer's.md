@@ -1,6 +1,6 @@
 # Data Acquisition Alzheimer's
 
-> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
+> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
 
 Guide for **Plan 01 Alzheimer's slice**: lock ADNI (LONI) as primary, document controlled access, and Docker-first scaffold (no live download until DUA).
 
@@ -26,7 +26,7 @@ These steps are **human / browser** and must not be baked into the image:
 
 1. Apply for an [ADNI / LONI IDA](https://adni.loni.usc.edu/) account.
 2. Complete and receive approval for the **ADNI Data Use Agreement**.
-3. After approval, place credentials in host `Bio-NAS/.env` (gitignored):
+3. After approval, place credentials in host `BASIL/.env` (gitignored):
 
 ```env
 ADNI_USER=your_loni_user
@@ -50,7 +50,7 @@ From [`src/config/disease_registry.yaml`](../../src/config/disease_registry.yaml
 
 ## Docker smoke + Plan-1 scaffold
 
-Bio-NAS is **Docker-first**. From `Bio-NAS/`:
+BASIL is **Docker-first**. From `BASIL/`:
 
 ```powershell
 docker compose up --build

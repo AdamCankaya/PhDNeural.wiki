@@ -1,6 +1,6 @@
 # Data Acquisition — Rheumatoid Arthritis (RA)
 
-> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
+> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
 
 Plan-1 Docker smoke uses public **GEO GSE71841** (blood DNA methylation, Illumina 450K-style beta matrix in series-matrix form).
 
@@ -38,4 +38,4 @@ Downloader: [`scripts/download_geo_ra_sample.py`](../../scripts/download_geo_ra_
 
 ## Docker
 
-From `Bio-NAS/`: `docker compose up --build` runs download → `verify_geo_smoke.py` → `train_toy_nas_cpu.py --ra`. See [`docker/README.md`](../../docker/README.md).
+From `BASIL/`: `docker compose up --build` runs download → `verify_geo_smoke.py` → `train_toy_nas_cpu.py --ra`. See [`docker/README.md`](../../docker/README.md).

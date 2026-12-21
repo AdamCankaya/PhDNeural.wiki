@@ -1,8 +1,8 @@
 # Code map and status
 
-The existing code provides CPU engineering demonstrations and partial research scaffolding. The [implementation backlog](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/plans/RESEARCH_INTEGRITY.md) separates verified behavior from proposed work.
+The existing code provides CPU engineering demonstrations and partial research scaffolding. The [implementation backlog](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/plans/RESEARCH_INTEGRITY.md) separates verified behavior from proposed work.
 
-| Path under Bio-NAS | Current status | Next acceptance evidence |
+| Path under BASIL | Current status | Next acceptance evidence |
 |---|---|---|
 | scripts/download_* and docker/entrypoint.sh | Tiny open BRCA, RA and aging runs. ADNI is a scaffold. | Eligible participants, permission and label audit |
 | scripts/train_toy_nas_cpu.py | Small width comparison | Isolate demonstration outputs and record actual label source |

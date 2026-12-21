@@ -1,6 +1,6 @@
 # Six-semester roadmap and tracking
 
-[Visual timeline](https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_timeline_dashboard.html) · [All tasks and acceptance evidence](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/phd_bio-nas_master_plan.md) · [Completion rules](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/plans/COMPLETION_CRITERIA.md)
+[Visual timeline](https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_timeline_dashboard.html) · [All tasks and acceptance evidence](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/phd_basil_master_plan.md) · [Completion rules](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/plans/COMPLETION_CRITERIA.md)
 
 | Term | Research and code | Decision and evidence required | Written work | Issues |
 |---|---|---|---|---|

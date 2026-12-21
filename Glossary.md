@@ -17,4 +17,4 @@
 | S1–S6 | Spring, Summer and Fall in 2027 and 2028 |
 | DUA | Data use agreement governing authorized access and reuse |
 
-[Protocol](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/phd_bio-nas_master_plan.md) · [FAQ](FAQ-and-Troubleshooting)
+[Protocol](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/phd_basil_master_plan.md) · [FAQ](FAQ-and-Troubleshooting)

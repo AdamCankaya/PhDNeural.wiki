@@ -7,4 +7,4 @@ The existing shared MLP, binary phenotype head and ordinal severity prototype ar
 - Validate every label mapping and pathway input against the signed study contract.
 - Treat expert stacking and survival analysis as optional. The current out-of-fold placeholder cannot support evaluation.
 
-[Remediation and tests](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/plans/RESEARCH_INTEGRITY.md) · [Architecture decisions](Architecture-Decisions)
+[Remediation and tests](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/plans/RESEARCH_INTEGRITY.md) · [Architecture decisions](Architecture-Decisions)

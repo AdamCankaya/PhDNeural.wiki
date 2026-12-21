@@ -24,13 +24,13 @@ flowchart TB
 | Deployment | Dockerized PostgreSQL (persistent volume) |
 | Purpose | Central Optuna study store for all NAS trials |
 
-### Local Docker (Bio-NAS smoke / Windows)
+### Local Docker (BASIL smoke / Windows)
 
-Developer machines (including Windows) should run Bio-NAS demos via **Docker Desktop**:
+Developer machines (including Windows) should run BASIL demos via **Docker Desktop**:
 
 1. Install [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/) (WSL 2 recommended) and start it.
-2. From `Bio-NAS/`, load [`docker/Dockerfile`](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docker/Dockerfile) and run: `docker compose up --build`.
-3. See [README § Deploy with Docker](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/README.md#5-deploy-with-docker-windows) and [docker/README.md](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docker/README.md).
+2. From `BASIL/`, load [`docker/Dockerfile`](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docker/Dockerfile) and run: `docker compose up --build`.
+3. See [README § Deploy with Docker](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/README.md#5-deploy-with-docker-windows) and [docker/README.md](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docker/README.md).
 
 ### Docker deployment checklist (Optuna Postgres hub)
 

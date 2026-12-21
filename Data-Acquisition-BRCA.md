@@ -1,10 +1,10 @@
 # Data Acquisition BRCA
 
-> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
+> **2027-2028 eligibility.** These acquisition notes describe previous engineering work. Verify all clinical endpoints against the [current study register](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/data/cohort_inventory.md). Aging is auxiliary. Longitudinal work is optional.
 
 Guide for **Year 1 Summer Step 1**: TCGA BRCA multi-omic sourcing, strict train/holdout split, and HDF5 serialization.
 
-Plan reference: Year 1 **Fall 2026** cohort sourcing in [`phd_bio-nas_master_plan.md`](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/phd_bio-nas_master_plan.md) (see also [live master plan](https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_master_plan.html)).
+Plan reference: Year 1 **Fall 2026** cohort sourcing in [`phd_basil_master_plan.md`](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/phd_basil_master_plan.md) (see also [live master plan](https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_master_plan.html)).
 
 ## Data source
 
@@ -26,7 +26,7 @@ Exclude future survival, censoring, outcome components and visits later than pre
 
 ## Disease registry — BRCA mappings
 
-From [`src/config/disease_registry.yaml`](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/src/config/disease_registry.yaml):
+From [`src/config/disease_registry.yaml`](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/src/config/disease_registry.yaml):
 
 | Task | Source column | Mapping |
 |------|---------------|---------|
@@ -52,7 +52,7 @@ The research loader remains incomplete. Begin with one assay and stable feature 
 
 ## Docker smoke + Plan-1 inventory verify (tiny open-access sample)
 
-Bio-NAS is **Docker-first**. On Windows, install and start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/), then from `Bio-NAS/` load the Dockerfile and run the image:
+BASIL is **Docker-first**. On Windows, install and start [Docker Desktop](https://docs.docker.com/desktop/setup/install/windows-install/), then from `BASIL/` load the Dockerfile and run the image:
 
 ```powershell
 docker compose up --build

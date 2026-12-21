@@ -18,7 +18,7 @@ The 2026 discovery run found seven candidate cases and no eligible pairs. Read t
 
 ### `Missing required configuration`
 
-Ensure `bio-nas_github_sync.config.json` exists (copy from `bio-nas_github_sync.config.json.example`) or set `GITHUB_OWNER`, `GITHUB_REPO`, and `GITHUB_PROJECT_NUMBER`.
+Ensure `basil_github_sync.config.json` exists (copy from `basil_github_sync.config.json.example`) or set `GITHUB_OWNER`, `GITHUB_REPO`, and `GITHUB_PROJECT_NUMBER`.
 
 ### `Project #N not found`
 
@@ -67,7 +67,7 @@ Run `--parse-only` locally (expects **24**). Open GitHub filter: [`label:phd-syn
 
 ### Do I need Docker Desktop on Windows?
 
-Yes for the supported path. Install [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/), start it, wait until the engine is **Running**, then from `Bio-NAS/` run `docker compose up --build`. That builds [`docker/Dockerfile`](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docker/Dockerfile) and runs the image. Full steps: [README § Deploy with Docker](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/README.md#5-deploy-with-docker-windows).
+Yes for the supported path. Install [Docker Desktop for Windows](https://docs.docker.com/desktop/setup/install/windows-install/), start it, wait until the engine is **Running**, then from `BASIL/` run `docker compose up --build`. That builds [`docker/Dockerfile`](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docker/Dockerfile) and runs the image. Full steps: [README § Deploy with Docker](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/README.md#5-deploy-with-docker-windows).
 
 ### `error during connect` / cannot find Docker daemon
 
@@ -75,25 +75,25 @@ Docker Desktop is not running (or still starting). Open Docker Desktop and retry
 
 ### `no configuration file provided: not found`
 
-Run Compose from `Bio-NAS/` (where `docker-compose.yml` lives), or pass `-f Bio-NAS/docker-compose.yml` from the parent checkout.
+Run Compose from `BASIL/` (where `docker-compose.yml` lives), or pass `-f BASIL/docker-compose.yml` from the parent checkout.
 
 ### Can I run without Docker?
 
-Host `pip install -r docker/requirements.txt` is documented as a fallback in [docker/README.md](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docker/README.md), but new work should stay Docker-first for reproducibility.
+Host `pip install -r docker/requirements.txt` is documented as a fallback in [docker/README.md](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docker/README.md), but new work should stay Docker-first for reproducibility.
 
 ## Dashboard & Pages
 
 ### Board / Pages look out of date after plan edit
 
 1. Sync issues, then regenerate: `..\.venv\Scripts\python.exe scripts/embed_dashboard_plan.py`
-2. Commit and push `phd_bio-nas_timeline_dashboard.html` and `phd_bio-nas_master_plan.html`
+2. Commit and push `phd_basil_timeline_dashboard.html` and `phd_basil_master_plan.html`
 3. Hard-refresh browser (Pages may take a minute)
 
 Canonical live URLs:
 
-- https://adamcankaya.github.io/PhDNeural/Bio-NAS/
-- https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_timeline_dashboard.html
-- https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_master_plan.html
+- https://adamcankaya.github.io/PhDNeural/BASIL/
+- https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_timeline_dashboard.html
+- https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_master_plan.html
 
 ### Dashboard localStorage stale
 
@@ -114,7 +114,7 @@ GitHub wikis require a first push to `{repo}.wiki.git`. Run:
 ..\.venv\Scripts\python.exe scripts/publish_wiki.py
 ```
 
-Or push to `main` with changes under `Bio-NAS/docs/wiki/` — triggers `.github/workflows/publish-wiki.yml`.
+Or push to `main` with changes under `BASIL/docs/wiki/` — triggers `.github/workflows/publish-wiki.yml`.
 
 ### `README.md` not on wiki
 

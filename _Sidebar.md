@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Deploy (Docker)](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/README.md#5-deploy-with-docker-windows)
+* [Deploy (Docker)](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/README.md#5-deploy-with-docker-windows)
 * [Workflow](Workflow)
 * [Roadmap and Tracking](Roadmap-and-Tracking)
 * [Static MTL Baseline](Static-MTL-Baseline)
@@ -18,10 +18,10 @@
 
 **Live**
 
-* [Pages landing](https://adamcankaya.github.io/PhDNeural/Bio-NAS/)
-* [Timeline dashboard](https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_timeline_dashboard.html)
-* [Master plan](https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_master_plan.html)
+* [Pages landing](https://adamcankaya.github.io/PhDNeural/BASIL/)
+* [Timeline dashboard](https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_timeline_dashboard.html)
+* [Master plan](https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_master_plan.html)
 * [Issues (phd-sync)](https://github.com/AdamCankaya/PhDNeural/issues?q=label%3Aphd-sync+is%3Aopen)
 * [Project board](https://github.com/users/AdamCankaya/projects/2)
-* [Five disease candidates](https://github.com/AdamCankaya/PhDNeural/blob/main/Bio-NAS/docs/data/cohort_inventory.md)
-* [Six-semester timeline](https://adamcankaya.github.io/PhDNeural/Bio-NAS/phd_bio-nas_timeline_dashboard.html)
+* [Five disease candidates](https://github.com/AdamCankaya/PhDNeural/blob/main/BASIL/docs/data/cohort_inventory.md)
+* [Six-semester timeline](https://adamcankaya.github.io/PhDNeural/BASIL/phd_basil_timeline_dashboard.html)
